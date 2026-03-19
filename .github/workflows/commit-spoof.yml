@@ -1,0 +1,16 @@
+name: Spoof Detector
+on:
+  push:
+  pull_request:
+    types: [opened, synchronize, reopened]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - id: spoof
+        uses: Ferejbo/commit-spoofing-detective-action@v1.0
+        with:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - if: steps.spoof.outputs.mismatch == 'true'
+        run: echo "🚨 SPOOF DETECTED!"
