@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: spoof
-        uses: ee09115/spoofing_detection@main
+        uses: ee09115/spoofing_detection@ak-adl
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - if: steps.spoof.outputs.spoofed == 'true'
