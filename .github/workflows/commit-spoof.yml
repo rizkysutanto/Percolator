@@ -7,10 +7,13 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       - id: spoof
-        uses: Ferejbo/commit-spoofing-detective-action@v1.0
+        uses: ee09115/spoofing_detection@main
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - if: steps.spoof.outputs.mismatch == 'true'
-        run: echo "🚨 SPOOF DETECTED!"
+      - if: steps.spoof.outputs.spoofed == 'true'
+        run: |
+          echo "🚨 COMMIT SPOOF DETECTED!"
+          echo "Author email doesn't match who pushed!"
+          exit 1
