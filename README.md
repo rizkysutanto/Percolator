@@ -23,7 +23,11 @@
 </p>
 
 <p align="center">
-  <code>Contract Address: COMING SOON</code>
+  <code>Contract Address: C8iBPXcLZ9MgSAo2SD7izyzPiYRcsrGuD2NcnmWjBAGS</code>
+</p>
+
+<p align="center">
+  <a href="https://bags.fm/launch/C8iBPXcLZ9MgSAo2SD7izyzPiYRcsrGuD2NcnmWjBAGS"><img src="https://img.shields.io/badge/%24PERCOLATOR-Buy_on_Bags-F5C842?style=for-the-badge" alt="$PERCOLATOR" /></a>
 </p>
 
 <p align="center">
